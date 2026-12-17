@@ -2,7 +2,7 @@
 # The Funniest One-Line Excuse Your Umbrella Gave for Vanishing in the Rain —
 # the umbrella was not lost: borrowed in 2019, it started a second family
 # next door. Deadpan domestication, not a plea; no taxi / wind / ribs cliche.
-# Gate check: 103 characters, under the 280 cap; one line, umbrella's own voice.
+# Gate check: 101 characters, under the 280 cap; one line, umbrella's own voice.
 import os
 
 LINE = "Your neighbour borrowed me in 2019. I have a wife and two kids there now. Please stop looking for me."
